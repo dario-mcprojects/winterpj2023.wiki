@@ -4,7 +4,7 @@
 Klar, fülle einfach das aus: https://forms.gle/4i67yBcCwhSM1cWa8
 
 ## Wann geht es los?
-Am 25., am 26. Juli, oder wann anders.
+Am 26. Juli, oder wann anders.
 
 ## Whitelist?
 Ja, auf dem Server ist eine Whilelist.
