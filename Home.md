@@ -17,4 +17,4 @@ Ein Survival-Projekt, wo es immer schneit.
 ## Server-IP
 `winterprojekt2023.ploudos.me`
 
-## Installation
+## [Installation](https://github.com/dario-mcprojects/winterpj2023/wiki/Installation)
