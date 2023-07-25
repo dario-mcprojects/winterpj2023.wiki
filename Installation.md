@@ -1,0 +1,47 @@
+<div align="center">
+
+## Installation des Modpacks
+
+</div>
+
+</div>
+
+<div align="center">
+
+### Download
+
+</div>
+
+Gehe einfach auf http://pandev.x10.mx/minecraft/winterprojekt-2023/.
+
+Unter "modpack" findest du die Versionen und lädst dann die Neuste herunter!
+
+(Downloade `verX.part1.exe` UND `verX.part2.zip` herunter!
+
+**Wie man das Modpack updatet steht in der Text-Datei auf der Webseite**
+
+<div align="center">
+
+### Installation
+
+</div>
+
+1. Führe die `verX.part1.exe` in einem leeren Ordner aus, oder wähle einen leeren Ordner als **Zielort** aus (Das wird dann der Modpack Ordner). **(Part 2 muss in dem selben Ordner sein wie Part 1!)**
+
+2. Gehe im Minecraft Launcher auf "Installationen" und danach auf "Neue Installation".
+3. Setze den Namen und Symbol deiner Wahl und wähle die **Forge-Version 1.16.5** aus. [(Link zum Forge-Download (Downloade "Latest"!)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
+
+4. Wähle das Spielverzeichnis aus, also den Modpack-Ordner.
+5. Klicke unten auf "Erstellen" und starte Minecraft mit der Installation
+
+<div align="center">
+
+### Was ist `Automatic_Keybindings_Fix.exe`?
+
+</div>
+
+Damit werden automatisch die Keybindings, die doppelt belegt wurden von Mods, gefixt!
+
+Einfach in dem Modpack-Ordner ausführen, oder als Zielort auswählen.
+
+
