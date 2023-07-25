@@ -34,7 +34,7 @@ Unter "modpack" findest du die Versionen und lädst dann die Neuste herunter!
 
 <div align="center">
 
-## Wofür ist der `versionX-patch` Ordner da?
+# Wofür ist der `versionX-patch` Ordner da?
 
 Damit werden entweder Config-Dateien von Mods modifiziert, behoben oder ähnliches.
 
@@ -44,13 +44,22 @@ Andere Änderungen können aber auch vorkommen.
 
 <div align="center">
 
-## Was ist `Automatic_Keybindings_Fix.exe`?
+# Was ist `Automatic_Keybindings_Fix.exe`?
 
 Damit werden automatisch die Keybindings, die doppelt belegt wurden von Mods, gefixt!
 
 Aber z.B. werden Sound, Grafik oder andere Einstellungen "Zurückgesetzt" (Soundeinstellungen sind danach auf 25%).
 
 Einfach in dem Modpack-Ordner ausführen, oder als Zielort auswählen.
+
+</div>
+
+
+<div align="center">
+
+# Was ist `shaders_pack_vX.exe`?
+
+Das sind (mehrere) Shader, die du in deinem Minecraft verwenden kannst.
 
 </div>
 
