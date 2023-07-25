@@ -1,6 +1,6 @@
 <div align="center">
 
-## Installation des Modpacks
+# Installation des Modpacks
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <div align="center">
 
-### Download
+## Download
 
 </div>
 
@@ -18,11 +18,9 @@ Unter "modpack" findest du die Versionen und lädst dann die Neuste herunter!
 
 (Downloade `verX.part1.exe` UND `verX.part2.zip` herunter!
 
-**Wie man das Modpack updatet steht in der Text-Datei auf der Webseite**
-
 <div align="center">
 
-### Installation
+## Installation
 
 </div>
 
@@ -36,12 +34,28 @@ Unter "modpack" findest du die Versionen und lädst dann die Neuste herunter!
 
 <div align="center">
 
-### Was ist `Automatic_Keybindings_Fix.exe`?
+## Wofür ist der `versionX-patch` Ordner da?
+
+Damit werden entweder Config-Dateien von Mods modifiziert, behoben oder ähnliches.
+
+Andere Änderungen können aber auch vorkommen.
 
 </div>
+
+<div align="center">
+
+## Was ist `Automatic_Keybindings_Fix.exe`?
 
 Damit werden automatisch die Keybindings, die doppelt belegt wurden von Mods, gefixt!
 
 Einfach in dem Modpack-Ordner ausführen, oder als Zielort auswählen.
 
+</div>
 
+<div align="center">
+
+# Update des Modpacks
+
+**Wie man das Modpack updatet steht in der Text-Datei auf der Webseite**
+
+</div>
