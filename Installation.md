@@ -48,6 +48,8 @@ Andere Änderungen können aber auch vorkommen.
 
 Damit werden automatisch die Keybindings, die doppelt belegt wurden von Mods, gefixt!
 
+Aber z.B. werden Sound, Grafik oder andere Einstellungen "Zurückgesetzt" (Soundeinstellungen sind danach auf 25%).
+
 Einfach in dem Modpack-Ordner ausführen, oder als Zielort auswählen.
 
 </div>
